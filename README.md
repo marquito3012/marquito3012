@@ -2,7 +2,7 @@
 
 ### Ingeniero Informático | Inteligencia Artificial | Deep Learning
 
-Bienvenido a mi perfil de GitHub. Me apasiona la resolución de problemas con herramientas relacionadas con la Inteligenia Artificial. Actualmente dedico gran parte de mi tiempo a mi Trabajo de Fin de Máster (TFM) y a explorar nuevas herramientas y librerías en el ecosistema de Python.
+Bienvenido a mi perfil de GitHub. Me apasiona la resolución de problemas con herramientas relacionadas con la Inteligencia Artificial. Actualmente dedico gran parte de mi tiempo a mi Trabajo de Fin de Máster (TFM) y a explorar nuevas herramientas y librerías en el ecosistema de Python.
 
 ---
 
